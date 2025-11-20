@@ -1,0 +1,26 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Mon Nov 11 21:27:36 2024
+# Process ID: 20644
+# Current directory: D:/DLab Project/lab5_for_student _new/lab5_for_student
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent13828 D:\DLab Project\lab5_for_student _new\lab5_for_student\lab5_for_student.xpr
+# Log file: D:/DLab Project/lab5_for_student _new/lab5_for_student/vivado.log
+# Journal file: D:/DLab Project/lab5_for_student _new/lab5_for_student\vivado.jou
+# Running On        :LAPTOP-DE18MR89
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :AMD Ryzen 7 3750H with Radeon Vega Mobile Gfx  
+# CPU Frequency     :2296 MHz
+# CPU Physical cores:4
+# CPU Logical cores :8
+# Host memory       :14966 MB
+# Swap memory       :13958 MB
+# Total Virtual     :28924 MB
+# Available Virtual :14651 MB
+#-----------------------------------------------------------
+start_gui
+open_project {D:/DLab Project/lab5_for_student _new/lab5_for_student/lab5_for_student.xpr}
+update_compile_order -fileset sources_1

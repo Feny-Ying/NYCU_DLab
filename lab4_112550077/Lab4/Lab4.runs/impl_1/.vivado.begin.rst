@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="39684" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="4820" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="21820" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="11760" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>

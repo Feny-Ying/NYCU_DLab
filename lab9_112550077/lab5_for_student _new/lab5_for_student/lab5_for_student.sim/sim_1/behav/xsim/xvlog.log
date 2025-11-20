@@ -1,0 +1,5 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/DLab Project/lab5_for_student _new/lab5_for_student/lab5_for_student.srcs/sources_1/new/BCD_counter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module BCD_counter
+INFO: [VRFC 10-311] analyzing module BCD
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/DLab Project/lab5_for_student _new/lab5_for_student/lab5_for_student.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

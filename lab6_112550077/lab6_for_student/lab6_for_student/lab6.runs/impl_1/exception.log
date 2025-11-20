@@ -1,0 +1,4 @@
+ERROR: Exception caught trying to open file D:\DLab Project\lab6_for_student\lab6_for_student\lab6.runs\impl_1/runme.log
+	Exception name: Error
+	Exception error code: 70
+	Exception message: 沒有使用權限

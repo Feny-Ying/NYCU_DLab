@@ -1,0 +1,98 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Sun Nov 10 12:15:39 2024
+| Host         : LAPTOP-DE18MR89 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file lab5_control_sets_placed.rpt
+| Design       : lab5
+| Device       : xc7a35ti
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    20 |
+|    Minimum number of control sets                        |    20 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    50 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    20 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     2 |
+| >= 6 to < 8        |     1 |
+| >= 8 to < 10       |     3 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |    14 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               0 |            0 |
+| No           | No                    | Yes                    |               1 |            1 |
+| No           | Yes                   | No                     |              18 |            9 |
+| Yes          | No                    | No                     |               8 |            3 |
+| Yes          | No                    | Yes                    |             175 |           60 |
+| Yes          | Yes                   | No                     |             148 |           43 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+------------------------------+----------------------------+------------------+----------------+--------------+
+|  Clock Signal  |         Enable Signal        |      Set/Reset Signal      | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+------------------------------+----------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | lcd0/icode                   |                            |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | lcd0/tcode[3]_i_1_n_0        |                            |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | lcd0/lcd_initialized_reg_n_0 | lcd0/SR[0]                 |                5 |              7 |         1.40 |
+|  clk_IBUF_BUFG | sw2/cnt_column1_reg[11][0]   | lcd0/SR[0]                 |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | sw2/E[0]                     | lcd0/SR[0]                 |                4 |              8 |         2.00 |
+|  clk_IBUF_BUFG | sw3/sw_out_reg_0[0]          | lcd0/SR[0]                 |                2 |              8 |         4.00 |
+|  clk_IBUF_BUFG | sw4/E[1]                     | lcd0/SR[0]                 |                7 |             16 |         2.29 |
+|  clk_IBUF_BUFG | check_inst/E[0]              | lcd0/SR[0]                 |                7 |             16 |         2.29 |
+|  clk_IBUF_BUFG | check_inst/E[1]              | lcd0/SR[0]                 |                7 |             16 |         2.29 |
+|  clk_IBUF_BUFG |                              | lcd0/SR[0]                 |               10 |             19 |         1.90 |
+|  clk_IBUF_BUFG | sw2/sel                      | sw2/count[0]_i_1__0_n_0    |                6 |             21 |         3.50 |
+|  clk_IBUF_BUFG | sw3/sel                      | sw3/count[0]_i_1__1_n_0    |                6 |             21 |         3.50 |
+|  clk_IBUF_BUFG | sw4/E[0]                     | lcd0/SR[0]                 |                8 |             21 |         2.62 |
+|  clk_IBUF_BUFG | sw4/sel                      | sw4/count[0]_i_1__2_n_0    |                6 |             21 |         3.50 |
+|  clk_IBUF_BUFG | sw1/sel                      | sw1/count[0]_i_1_n_0       |                6 |             21 |         3.50 |
+|  clk_IBUF_BUFG | lcd0/lcd_initialized_reg_n_0 | lcd0/text_count[0]_i_1_n_0 |                7 |             25 |         3.57 |
+|  clk_IBUF_BUFG | sw2/sw_out_reg_0[0]          | lcd0/SR[0]                 |                7 |             27 |         3.86 |
+|  clk_IBUF_BUFG | check_inst/error_reg_2[0]    | lcd0/SR[0]                 |                7 |             27 |         3.86 |
+|  clk_IBUF_BUFG | sw3/E[0]                     | lcd0/SR[0]                 |                8 |             28 |         3.50 |
+|  clk_IBUF_BUFG | lcd0/init_e_i_1_n_0          | lcd0/SR[0]                 |                7 |             32 |         4.57 |
++----------------+------------------------------+----------------------------+------------------+----------------+--------------+
+
+

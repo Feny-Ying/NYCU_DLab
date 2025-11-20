@@ -1,0 +1,90 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="3140" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="18340" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="1848" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="8844" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="18212" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="14916" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="10692" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="4040" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="5364" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="12932" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="4672" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="12072" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="2184" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="15336" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="3224" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="14280" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="13228" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="нiей" Host="LAPTOP-DE18MR89" Pid="5236" HostCore="8" HostMemory="014966337536">
+    </Process>
+</ProcessHandle>
